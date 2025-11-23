@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prata&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+/* Custom Scrollbar (Đã chuyển sang tông Bronze và Vee) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #efe9e3; /* vee-100 */
+}
+
+::-webkit-scrollbar-thumb {
+  /* THAY ĐỔI: Dùng gradient bronze/vee thay cho hồng/tím */
+  background: linear-gradient(
+    to bottom,
+    #c9b59c,
+    #b5a08a
+  ); /* bronze-400 đến vee-500 */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  /* THAY ĐỔI: Hover tối hơn một chút */
+  background: linear-gradient(
+    to bottom,
+    #b5a08a,
+    #9a8570
+  ); /* vee-500 đến vee-600 */
+}
+
+/* Custom Animations */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Smooth Transitions */
+* {
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+/* Selection Color (Đã chuyển sang tông Bronze/Vee) */
+::selection {
+  /* THAY ĐỔI: Màu chọn (selection) là màu bronze nhạt với chữ vee-900 */
+  background-color: #e8dbc8; /* Tông bronze nhạt (gần bronze-200) */
+  color: #3d3530; /* vee-900 */
+}
